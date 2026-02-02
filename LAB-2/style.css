@@ -1,0 +1,116 @@
+:root {
+    --primary: #6366f1;
+    --dark: #0f172a;
+    --light: #f8fafc;
+    --glass: rgba(255, 255, 255, 0.8);
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    background: linear-gradient(135deg, #e0e7ff 0%, #f1f5f9 100%);
+    color: var(--dark);
+    min-height: 100vh;
+}
+
+header {
+    background: var(--dark);
+    color: white;
+    padding: 60px 20px;
+    text-align: center;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+}
+
+.container {
+    max-width: 1100px;
+    margin: -50px auto 50px;
+    padding: 0 20px;
+}
+
+.card {
+    background: var(--glass);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 20px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.section-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-left: 5px solid var(--primary);
+    padding-left: 15px;
+    margin-bottom: 25px;
+}
+
+.section-title h2 { margin: 0; font-size: 1.5rem; }
+.section-title span { color: var(--primary); font-weight: 700; font-size: 0.8rem; text-transform: uppercase; }
+
+/* Multimedia Elements */
+.main-video {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.grid-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.full-width-audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+/* 6. Image Gallery Styles */
+.gallery {
+    display: flex;
+    flex-wrap: wrap; /* cite: 236 */
+    gap: 20px;
+    justify-content: center;
+}
+
+.gallery-item {
+    flex: 1;
+    min-width: 250px;
+    background: white;
+    padding: 10px;
+    border-radius: 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(99, 102, 241, 0.2);
+}
+
+.gallery-item img {
+    width: 100%; /* cite: 244 */
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.gallery-item p {
+    margin: 15px 0 5px;
+    font-weight: 600;
+}
+
+footer {
+    text-align: center;
+    padding: 40px;
+    color: #64748b;
+    font-size: 0.9rem;
+}
+
+/* Responsiveness cite: 212 */
+@media (max-width: 768px) {
+    .grid-split { grid-template-columns: 1fr; }
+    header { padding: 40px 20px; }
+}

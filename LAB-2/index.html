@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia Design | Practical 2</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Multimedia Integration</h1>
+            <p>Adani University | Practical 02</p>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <section class="card">
+            <div class="section-title">
+                <h2>Video Player</h2>
+                <span>HTML5 <video> Tag</span>
+            </div>
+            <video class="main-video" controls poster="https://images.unsplash.com/photo-1611162617474-5b21e879e113?q=80&w=1000&auto=format&fit=crop">
+                <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </section>
+
+        <div class="grid-split">
+            <section class="card">
+                <h3>Audio Stream</h3>
+                <audio controls class="full-width-audio">
+                    <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+            </section>
+
+            <section class="card">
+                <h3>Document Embed</h3>
+                <embed src="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" type="application/pdf" width="100%" height="150px">
+            </section>
+        </div>
+
+        <section class="card">
+            <div class="section-title">
+                <h2>Project Gallery</h2>
+                <span>Responsive Flexbox Layout</span>
+            </div>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=500&auto=format&fit=crop" alt="Web Dev">
+                    <p>Web Development</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=500&auto=format&fit=crop" alt="Cybersecurity">
+                    <p>Network Security</p>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?q=80&w=500&auto=format&fit=crop" alt="Coding">
+                    <p>System Architecture</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 FEST - Bachelor of Technology (CSE-AI/ML)</p>
+    </footer>
+
+</body>
+</html>

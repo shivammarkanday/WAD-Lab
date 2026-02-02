@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | Registration</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="form-container">
+        <header class="form-header">
+            <h2>Student Registration</h2>
+            <p>Please fill in your details to create an account.</p>
+        </header>
+
+        <form action="success.html" method="get">
+            
+            <fieldset>
+                <legend>Personal Information</legend>
+                
+                <div class="input-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" name="name" placeholder="e.g. John Doe" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="pass">Password</label>
+                    <input type="password" id="pass" name="password" required>
+                </div>
+
+                <div class="radio-group">
+                    <span>Gender:</span>
+                    <label><input type="radio" name="gender" value="Male" checked> Male</label>
+                    <label><input type="radio" name="gender" value="Female"> Female</label>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Academic Preferences</legend>
+
+                <div class="input-group">
+                    <label for="dept">Department</label>
+                    <select id="dept" name="department">
+                        <option value="CSE">Computer Science (CSE)</option>
+                        <option value="ECE">Electronics (ECE)</option>
+                        <option value="ME">Mechanical (ME)</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Interest Area (Datalist)</label>
+                    <input list="interests" name="interest" placeholder="Type to search...">
+                    <datalist id="interests">
+                        <option value="Artificial Intelligence">
+                        <option value="Machine Learning">
+                        <option value="Cyber Security">
+                        <option value="Web Development">
+                    </datalist>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Status & Feedback</legend>
+                
+                <div class="status-item">
+                    <label>Profile Completion</label>
+                    <progress value="75" max="100"></progress>
+                    <span class="status-val">75%</span>
+                </div>
+
+                <div class="status-item">
+                    <label>Academic Standing</label>
+                    <meter value="85" min="0" max="100" low="40" high="80" optimum="90"></meter>
+                    <span class="status-val">Excellent</span>
+                </div>
+
+                <div class="input-group">
+                    <label for="comments">Additional Comments</label>
+                    <textarea id="comments" name="comments" rows="3"></textarea>
+                </div>
+            </fieldset>
+
+            <div class="form-actions">
+                <input type="reset" value="Clear Form" class="btn-secondary">
+                <input type="submit" value="Complete Registration" class="btn-primary">
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
